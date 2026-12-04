@@ -22,15 +22,14 @@ export default function AboutMe() {
       </h2>
       <div className="space-y-4 text-subtext0 leading-relaxed bg-crust/50 p-6 rounded-xl border border-surface0 backdrop-blur-sm shadow-lg shadow-crust/50">
         <p>
-          As a freshman EECS undergraduate (International Bachelor Degree
-          Program) at National Tsing Hua University (NTHU), I specialize in AI
-          systems, embedded software, and low-level systems programming with a
-          primary focus on Rust, C++, and Python. Alongside hardware-software
-          integration on ESP32-S3 microcontrollers and local computer vision
-          pipelines, I also work with TypeScript, Java, and x86 Assembly across
-          infrastructure and tooling projects. I&apos;m captivated by the
-          intricate &quot;ins and outs&quot; of computing - the challenge and
-          control that come with engineering software close to the metal.
+          As a freshman EECS undergraduate at National Tsing Hua University
+          (NTHU), I specialize in systems programming with a primary focus on
+          Rust, complemented by strong foundations in Python and C++. While my
+          passion lies in low-level development - storage engines, OS kernels,
+          compilers, and embedded firmware - I also work with TypeScript, Java,
+          and Assembly, and occasionally build computer vision and AI projects.
+          I&apos;m captivated by the intricate &quot;ins and outs&quot; of
+          computing and engineering software close to the metal.
         </p>
         <div>
           <button

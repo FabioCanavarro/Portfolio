@@ -2,17 +2,16 @@ import Portfolio from "./portfolio";
 import { getSortedPostsData } from "@/lib/posts";
 
 export const metadata = {
-  title: "Fabio Canavarro | AI Systems & Embedded Software",
+  title: "Fabio Canavarro | Systems Programmer & Developer",
   description:
-    "Portfolio of Fabio Canavarro, an EECS undergraduate at National Tsing Hua University (NTHU) specializing in AI systems, embedded software, and Rust systems programming.",
+    "The portfolio of Fabio Canavarro, an EECS undergraduate at National Tsing Hua University (NTHU) specializing in Rust, systems programming, and open-source contributions.",
   keywords: [
     "Fabio Canavarro",
-    "NTHU EECS",
-    "AI Systems",
-    "Embedded Software",
     "Rust Developer",
     "Systems Programming",
+    "Embedded Software",
     "Portfolio",
+    "OS Kernel",
   ],
 };
 

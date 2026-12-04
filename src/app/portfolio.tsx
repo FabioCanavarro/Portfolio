@@ -12,13 +12,13 @@ const jsonLd = {
   name: "Fabio Canavarro",
   url: "https://fabioc.vercel.app/",
   sameAs: ["https://github.com/FabioCanavarro"],
-  jobTitle: "EECS Undergraduate & Systems Engineer",
+  jobTitle: "Systems Programmer & Developer",
   affiliation: {
     "@type": "CollegeOrUniversity",
     name: "National Tsing Hua University (NTHU)",
   },
   description:
-    "An EECS undergraduate at National Tsing Hua University (NTHU IBP) specializing in AI systems, embedded software, and Rust systems programming.",
+    "An EECS undergraduate at National Tsing Hua University (NTHU) specializing in Rust, systems programming, and building foundational technologies.",
   alumniOf: "National Tsing Hua University (NTHU)",
 };
 

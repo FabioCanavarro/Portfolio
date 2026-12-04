@@ -28,22 +28,6 @@ import OpenSource from "./open-source";
 
 const projects = [
   {
-    title: "SortSense (In Progress)",
-    description:
-      "In-progress smart waste-sorting bin pairing dual-core ESP32-S3 firmware (PSRAM-buffered camera streaming over WebSockets and interrupt-driven IR drop verification) with a local fine-tuned YOLO26n FastAPI inference server.",
-    tags: ["ESP32-S3", "C++", "FreeRTOS", "FastAPI", "YOLO26n", "In Progress"],
-    icon: <Bot className="w-6 h-6 text-green" />,
-    link: "https://github.com/SortSense",
-  },
-  {
-    title: "Face-Tracking Laser",
-    description:
-      "An offline real-time computer vision pipeline chaining Haar Cascade proposals, ONNX YuNet 5-landmark detection, CSRT tracking, and local ArcFace recognition to drive a 2-axis Arduino pan-tilt laser gimbal.",
-    tags: ["Python", "OpenCV", "ONNX YuNet", "CSRT", "ArcFace", "Arduino"],
-    icon: <Bot className="w-6 h-6 text-red" />,
-    link: "https://github.com/FabioCanavarro/FaceTrackinglaser",
-  },
-  {
     title: "EpochDB",
     description: "An intelligent, persistent key-value store built in Rust. Features a multi-tree architecture, atomic TTLs, and a concurrent background thread for data lifecycle management. Published to crates.io",
     tags: ["Rust", "Systems Programming", "Database", "Concurrency", "sled", "Embedded Database"],
@@ -93,7 +77,7 @@ const projects = [
   {
     title: "Agrobiosync",
     description:
-      "Led the development of an IoT-based automated farming system. Programmed the ESP8266 firmware and React dashboard with AI assistance to monitor and control cultivation.",
+      "Led the development of an IoT-based automated farming system (1st place in a school research competition). Programmed the ESP8266 firmware and React dashboard to monitor and control cultivation.",
     tags: ["C++", "IoT", "ESP8266", "React", "Web Dev", "AI-Assisted"],
     icon: <Sparkles className="w-6 h-6 text-green" />,
     link: "https://github.com/FabioCanavarro/Agrobiosync",
@@ -113,6 +97,22 @@ const projects = [
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "React", "AI-Assisted"],
     icon: <Code className="w-6 h-6 text-teal" />,
     link: "https://github.com/FabioCanavarro/portfolio",
+  },
+  {
+    title: "Face-Tracking Laser",
+    description:
+      "May 2024 - Jul 2025 | Offline computer vision pipeline chaining Haar Cascade proposals, ONNX YuNet 5-landmark detection, CSRT tracking, and local ArcFace recognition to drive a 2-axis Arduino pan-tilt laser gimbal.",
+    tags: ["Python", "OpenCV", "ONNX YuNet", "CSRT", "ArcFace", "Arduino"],
+    icon: <Bot className="w-6 h-6 text-red" />,
+    link: "https://github.com/FabioCanavarro/FaceTrackinglaser",
+  },
+  {
+    title: "SortSense",
+    description:
+      "Oct 2026 - | Smart waste-sorting bin pairing dual-core ESP32-S3 firmware (PSRAM-buffered camera streaming over WebSockets and interrupt-driven IR drop verification) with a local fine-tuned YOLO26n FastAPI server.",
+    tags: ["ESP32-S3", "C++", "FreeRTOS", "FastAPI", "YOLO26n"],
+    icon: <Bot className="w-6 h-6 text-green" />,
+    link: "https://github.com/SortSense",
   },
 ];
 
@@ -165,7 +165,7 @@ const MainBody = ({ posts }: MainBodyProps) => {
             Fabio Canavarro
           </motion.h1>
           <AnimatedText
-            text="NTHU EECS undergraduate building AI systems, embedded software, and Rust infrastructure."
+            text="NTHU EECS undergraduate and systems programmer crafting low-level solutions with code."
             el="h2"
             className="text-lg md:text-xl text-subtext0 mb-8"
           />
