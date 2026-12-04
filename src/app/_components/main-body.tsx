@@ -109,7 +109,7 @@ const projects = [
   {
     title: "SortSense",
     description:
-      "Oct 2026 - | Smart waste-sorting bin pairing dual-core ESP32-S3 firmware (PSRAM-buffered camera streaming over WebSockets and interrupt-driven IR drop verification) with a local fine-tuned YOLO26n FastAPI server.",
+      "Oct 2026 - Present | Smart waste-sorting bin pairing dual-core ESP32-S3 firmware (PSRAM-buffered camera streaming over WebSockets and interrupt-driven IR drop verification) with a local fine-tuned YOLO26n FastAPI server.",
     tags: ["ESP32-S3", "C++", "FreeRTOS", "FastAPI", "YOLO26n"],
     icon: <Bot className="w-6 h-6 text-green" />,
     link: "https://github.com/SortSense",
