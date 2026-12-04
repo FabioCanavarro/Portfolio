@@ -28,6 +28,22 @@ import OpenSource from "./open-source";
 
 const projects = [
   {
+    title: "SortSense (In Progress)",
+    description:
+      "In-progress smart waste-sorting bin pairing dual-core ESP32-S3 firmware (PSRAM-buffered camera streaming over WebSockets and interrupt-driven IR drop verification) with a local fine-tuned YOLO26n FastAPI inference server.",
+    tags: ["ESP32-S3", "C++", "FreeRTOS", "FastAPI", "YOLO26n", "In Progress"],
+    icon: <Bot className="w-6 h-6 text-green" />,
+    link: "https://github.com/SortSense",
+  },
+  {
+    title: "Face-Tracking Laser",
+    description:
+      "An offline real-time computer vision pipeline chaining Haar Cascade proposals, ONNX YuNet 5-landmark detection, CSRT tracking, and local ArcFace recognition to drive a 2-axis Arduino pan-tilt laser gimbal.",
+    tags: ["Python", "OpenCV", "ONNX YuNet", "CSRT", "ArcFace", "Arduino"],
+    icon: <Bot className="w-6 h-6 text-red" />,
+    link: "https://github.com/FabioCanavarro/FaceTrackinglaser",
+  },
+  {
     title: "EpochDB",
     description: "An intelligent, persistent key-value store built in Rust. Features a multi-tree architecture, atomic TTLs, and a concurrent background thread for data lifecycle management. Published to crates.io",
     tags: ["Rust", "Systems Programming", "Database", "Concurrency", "sled", "Embedded Database"],
@@ -48,7 +64,7 @@ const projects = [
       "A persistent, log-structured key-value store in Rust, and a multi-threaded server-client implementation with a custom network protocol.",
     tags: ["Rust", "Distributed Systems", "Networking", "KVS"],
     icon: <Server className="w-6 h-6 text-blue" />,
-    link: "https://github.com/FabioCanavarro/FerrisLog-ServerClient",
+    link: "https://github.com/FabioCanavarro/FerrisLog",
   },
   {
     title: "Mochadeck",
@@ -56,7 +72,7 @@ const projects = [
       "A fully custom keyboard designed from hardware to firmware for the Hack Club Keeb event. Includes KiCad schematics, PCB layout, BOMs, 3D .step files, and custom firmware.",
     tags: ["Hardware Design", "PCB Design", "Firmware", "KiCad", "Mechanical Keyboard"],
     icon: <Keyboard className="w-6 h-6 text-yellow" />,
-    link: "https://github.com/FabioCanavarro/custom-keyboard",
+    link: "https://github.com/FabioCanavarro/MochaDeck",
   },
     {
     title: "Iridation",
@@ -97,14 +113,6 @@ const projects = [
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "React", "AI-Assisted"],
     icon: <Code className="w-6 h-6 text-teal" />,
     link: "https://github.com/FabioCanavarro/portfolio",
-  },
-  {
-    title: "AI & Computer Vision Projects",
-    description:
-      "A collection of projects including face detection (Yunet) and an automated laser sentry, exploring AI and robotics.",
-    tags: ["Python", "C++", "C#", "OpenCV", "AI/ML"],
-    icon: <Bot className="w-6 h-6 text-red" />,
-    link: "https://github.com/FabioCanavarro/",
   },
 ];
 
@@ -157,7 +165,7 @@ const MainBody = ({ posts }: MainBodyProps) => {
             Fabio Canavarro
           </motion.h1>
           <AnimatedText
-            text="A 17-year-old developer and researcher crafting innovative solutions with code."
+            text="NTHU EECS undergraduate building AI systems, embedded software, and Rust infrastructure."
             el="h2"
             className="text-lg md:text-xl text-subtext0 mb-8"
           />

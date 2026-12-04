@@ -2,15 +2,17 @@ import Portfolio from "./portfolio";
 import { getSortedPostsData } from "@/lib/posts";
 
 export const metadata = {
-  title: "Fabio Canavarro | Systems Programmer & Developer",
+  title: "Fabio Canavarro | AI Systems & Embedded Software",
   description:
-    "The portfolio of Fabio Canavarro, a 16-year-old software developer specializing in Rust, systems programming, and open-source contributions.",
+    "Portfolio of Fabio Canavarro, an EECS undergraduate at National Tsing Hua University (NTHU) specializing in AI systems, embedded software, and Rust systems programming.",
   keywords: [
     "Fabio Canavarro",
+    "NTHU EECS",
+    "AI Systems",
+    "Embedded Software",
     "Rust Developer",
     "Systems Programming",
     "Portfolio",
-    "OS Kernel",
   ],
 };
 

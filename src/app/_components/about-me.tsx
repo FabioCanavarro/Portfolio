@@ -22,16 +22,15 @@ export default function AboutMe() {
       </h2>
       <div className="space-y-4 text-subtext0 leading-relaxed bg-crust/50 p-6 rounded-xl border border-surface0 backdrop-blur-sm shadow-lg shadow-crust/50">
         <p>
-          As a 17-year-old software developer, I specialize in systems
-          programming with a primary focus on Rust, complemented by a strong
-          foundation in Python. While my passion lies with low-level
-          development, I am also familiar with languages like C++, Java,
-          TypeScript, HTML, and CSS from various projects. I&apos;m
-          captivated by the intricate &quot;ins and outs&quot; of
-          computing—the challenge and control that come with low-level
-          development. The incredible leap in performance from early
-          computers to today&apos;s systems inspires me to engineer software
-          that is both powerful and efficient.
+          As a freshman EECS undergraduate (International Bachelor Degree
+          Program) at National Tsing Hua University (NTHU), I specialize in AI
+          systems, embedded software, and low-level systems programming with a
+          primary focus on Rust, C++, and Python. Alongside hardware-software
+          integration on ESP32-S3 microcontrollers and local computer vision
+          pipelines, I also work with TypeScript, Java, and x86 Assembly across
+          infrastructure and tooling projects. I&apos;m captivated by the
+          intricate &quot;ins and outs&quot; of computing - the challenge and
+          control that come with engineering software close to the metal.
         </p>
         <div>
           <button

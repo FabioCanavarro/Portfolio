@@ -10,16 +10,16 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Fabio Canavarro",
-  url: "https://fabiocanavarro.vercel.app/",
+  url: "https://fabioc.vercel.app/",
   sameAs: ["https://github.com/FabioCanavarro"],
-  jobTitle: "Software Developer",
-  worksFor: {
-    "@type": "Organization",
-    name: "Arts&Legend.id",
+  jobTitle: "EECS Undergraduate & Systems Engineer",
+  affiliation: {
+    "@type": "CollegeOrUniversity",
+    name: "National Tsing Hua University (NTHU)",
   },
   description:
-    "A 16-year-old software developer specializing in Rust, systems programming, and building foundational technologies.",
-  alumniOf: "Hackclub",
+    "An EECS undergraduate at National Tsing Hua University (NTHU IBP) specializing in AI systems, embedded software, and Rust systems programming.",
+  alumniOf: "National Tsing Hua University (NTHU)",
 };
 
 
